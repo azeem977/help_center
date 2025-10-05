@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,500;0,600;0,800;0,900;1,100;1,200;1,300;1,400;1,600;1,700;1,800;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+ 
+  box-sizing: border-box;
+}
+
+.mid {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.mid h1 { 
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 40px;
+  font-weight: 650;
+  color: #2c415a;
+  margin-bottom: 20px;
+}
+
+.text input { 
+
+  width: 900px;
+  height: 150px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: #333;
+  resize: none;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.text {
+  display: grid;
+  margin: 0 auto;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.text button {
+  width: 600px;
+  padding: 15px;
+  margin: 30px auto;
+  font-size: 16px;
+  color: #fff;
+  background: linear-gradient(90deg, #007d8a, #005f71);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Noto Sans', sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+.question-card {
+  text-align: center;
+}
+
+.question-heading {
+  margin: 100px 0;
+}
+
+.question-heading h1 {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 40px;
+ 
+  color: #2c415a;
+  text-align: center;
+}
+
+.question-heading span {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 19px;
+  font-weight: 350;
+  color: #2C415A;
+  text-align: center;
+}
+
+.question-heading p {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.quest {
+  background-color: white;
+  padding: 15px;
+  margin: 10px auto;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease;
+  box-shadow: 3px 4.46px 20px 6px #2C415A26;
+  width: 950px;
+  height: 57px;
+  text-align: left;
+}
+ 
+
+.box {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 55.9px;
+  text-align: center;
+  color: #2C415A;
+}
+
+ 
+ 
+
+.header {
+  margin: 60px 0 40px;
+  text-align: center;
+}
+
+.header .box {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: #2c415a;
+}
+
+.contain {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin: 20px auto; 
+}
+
+.items {
+  width: 200px;
+  height: 180px;
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  text-align: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+ 
+}
+
+.items:hover {
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.items img {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 15px;
+}
+
+.items div {
+  font-family: 'Noto Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  color: #2c415a;
+  text-align: center;
+}
+
+
+
+ 
+
+  .login-container {
+    width: 320px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+
+  .login-container h2 {
+   
+    color: #33475b;
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .login-container p {
+    color: #78899c;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .input-field {
+    width: 404px;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #e0e4eb;
+    border-radius: 25px;
+    outline: none;
+    font-size: 14px;
+    color: #33475b;
+  }
+
+  .checkbox-container {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    color: #33475b;
+    margin-bottom: 20px;
+  }
+
+  
+  .login-button { 
+    width: 404px;
+    padding: 12px;
+    font-size: 16px;
+    color: #ffffff;
+    background: linear-gradient(90deg, #1D5562 0%, #2C7A94 100%);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+ 
+
+
